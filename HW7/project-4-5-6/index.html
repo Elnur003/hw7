@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
+    <title>Shop</title>
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="container header-container">
+        <h2 class="heder-title">Shop</h2>
+        <a class="header-link" href="#">Create</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="cards">
+        <div class="container">
+          <div class="filters">
+            <input type="text" class="search-input" placeholder="Поиск..." />
+            <button class="search-btn">Поиск</button>
+            <button class="favorite-filter">Показать избранное</button>
+
+            <select class="price-select">
+              <option value="">Сортировка по цене</option>
+              <option value="more">Сначала по дороже</option>
+              <option value="less">Сначала по дешевле</option>
+            </select>
+          </div>
+
+          <p class="loader">Loading...</p>
+          <p class="empty">Пока нет товаров</p>
+
+          <div class="row"></div>
+        </div>
+      </section>
+    </main>
+
+    <script src="./main.js"></script>
+  </body>
+</html>

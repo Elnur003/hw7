@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="../../style.css" />
+  </head>
+  <body>
+
+    <header class="header">
+      <div class="container header-container">
+        <h2 class="header-title"><a href="../../index.html">Shop</a></h2>
+        <a class="header-link" href="./create.html">Create</a>
+      </div>
+    </header>
+
+    <section class="create">
+      <div class="container">
+        <form id="create-form">
+          <h2>Create product</h2>
+          <div class="form-group">
+            <label for="title">Title</label>
+            <input type="text" id="title" name="title" required />
+          </div>
+
+          <div class="form-group">
+            <label for="description">Description</label>
+            <input type="text" id="description" name="description" />
+          </div>
+
+          <div class="form-group">
+            <label for="price">Price</label>
+            <input type="text" id="price" name="price" required />
+          </div>
+
+          <div class="form-group">
+            <label for="image">Image</label>
+            <input type="file" id="image" name="image" required />
+            <!-- {image: file} -->
+          </div>
+          
+          <button type="submit" class="btn-create">Create</button>
+        </form>
+      </div>
+    </section>
+    <script src="./create.js"></script>
+  </body>
+</html>
